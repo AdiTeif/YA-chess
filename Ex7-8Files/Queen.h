@@ -1,9 +1,9 @@
 #pragma once
 #include "Pices.h"
 
-class Queen
+class Queen : public Pices
 {
 public:
-	Queen(std::string src, char piceSign);
+	Queen(const std::string& src, char piceSign);
 
 };

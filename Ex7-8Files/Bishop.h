@@ -4,5 +4,5 @@
 class Bishop
 {
 public:
-	Bishop(std::string src, char piceSign);
+	Bishop(const std::string& src, char piceSign);
 };

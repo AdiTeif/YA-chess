@@ -5,11 +5,11 @@ class Board
 {
 
 private:
-    char bord[BOARD_SIZE][BOARD_SIZE];
-    Pices* pice;
+    char _bord[BOARD_SIZE][BOARD_SIZE];
+    Pices* _pice;
 
 protected:
     Board();
     char updateCurrBoard();
     void showBoard() const;
-};
+}; 

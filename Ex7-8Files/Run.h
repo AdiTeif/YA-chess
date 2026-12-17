@@ -5,10 +5,10 @@ class Run
 {
 public:
 	Run();
-	void runGame();
+	void runGame() const;
 
 
 private:
-	int turn;
-	int playerTurn();
+	int _turn;
+	int _playerTurn();
 };

@@ -5,12 +5,12 @@ class Pices
 protected:
 	std::string _dest;
 
-	Pices(std::string src, char piceSign);
-	void setSrc();
-	bool canMove();
-	bool isTaken();
-	bool isPinned();
-	virtual std::string movePatterns() = 0;
+	Pices(const std::string& src, char piceSign);
+	void setSrc(const std::string& dest);
+	bool canMove() const;
+	bool isTaken() const;
+	bool isPinned() const;
+	virtual void movePatterns() const= 0;
 	void setPiceSign();
 
 

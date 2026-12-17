@@ -3,5 +3,5 @@
 class Knight : public Pices
 {
 public:
-	Knight(std::string src, char piceSign);
+	Knight(const std::string& src, char piceSign);
 };

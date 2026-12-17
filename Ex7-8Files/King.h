@@ -1,10 +1,10 @@
 #pragma once
 #include "Pices.h"
 
-class King
+class King : public Pices
 {
 public:
-	King(std::string src, char piceSign);
+	King(const std::string& src, char piceSign);
 
 private:
 	bool isChecked() const;
