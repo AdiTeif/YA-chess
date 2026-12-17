@@ -3,7 +3,7 @@
 class Pices
 {
 protected:
-	std::string dest;
+	std::string _dest;
 
 	Pices(std::string src, char piceSign);
 	void setSrc();
@@ -15,7 +15,7 @@ protected:
 
 
 private:
-	std::string src;
-	char piceSign;
+	std::string _src;
+	char _piceSign;
 
 };
